@@ -1,0 +1,32 @@
+# buffq
+
+**Pure-HTTP Data Engineering · Model Context Protocol (MCP) Servers & UI Apps · Lightweight Node.js Systems**
+
+Building fast, dependency-minimal open-source tooling for structured data extraction, AI agent protocols, and automated operational workflows.
+
+---
+
+## Featured Open-Source Projects
+
+| Project | Description | Highlights |
+| :--- | :--- | :--- |
+| [**`buffq/luma-mcp`**](https://github.com/buffq/luma-mcp) | Pure-HTTP Luma (`lu.ma` / `luma.com`) event & organizer CLI, ESM SDK, and zero-key local MCP server. | 78 MB peak RAM · 150+ offline unit tests · streaming HTML email hygiene · ProseMirror AST walker |
+| [**`buffq/mcp-app-dashboard-starter`**](https://github.com/buffq/mcp-app-dashboard-starter) | Zero-framework, single-file `SEP-1865` MCP App UI starter for interactive host-embedded telemetry dashboards. | Single-file `esbuild` bundle · pure SVG charts · dark/light host theme sync · multi-tier fallback telemetry |
+| [**`buffq/clearbid-toolkit`**](https://github.com/buffq/clearbid-toolkit) | Zero-dependency stdio MCP server, deterministic procurement Bid/No-Go scoring engine, auction Buyer's Premium arbitrage math & n8n workflow templates. | Zero npm dependencies · offline RFP & ROI calculators · 7-tool JSON-RPC 2.0 MCP server · 5 n8n JSON pipelines |
+
+---
+
+## Engineering Focus
+
+- **Pure-HTTP streaming over headless browser bloat** — Direct JSON/HTML ingestion with bounded concurrency, streaming parsers (`htmlparser2`), and V8 heap governance instead of multi-gigabyte Chromium containers.
+- **Deterministic `node:test` verification** — Offline fixture-driven unit suites (150+ tests), strict schema boundaries, and CI verification across Node.js 20 & 22 LTS.
+- **Zero-dependency protocol implementations** — Raw JSON-RPC 2.0 stdio MCP servers and zero-framework, CSP-safe single-file `SEP-1865` MCP App UIs built for low startup latency and clean portability.
+- **Open-Core architecture** — Core extraction engines, deterministic scoring/pricing math, CLIs, SDKs, and local MCP servers run 100% offline with zero vendor lock-in; hosted cloud execution stays strictly opt-in.
+
+---
+
+## Links
+
+- **Technical Writing:** [DEV.to (`@clearbid`)](https://dev.to/clearbid)
+- **Workflow Engineering:** [n8n Community (`@buffq`)](https://community.n8n.io/u/buffq)
+- **Optional Hosted Cloud Actors:** [Apify Store (`clearbid-data`)](https://apify.com/clearbid-data)
